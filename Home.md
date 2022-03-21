@@ -1,1 +1,1 @@
-Welcome to the tr_domain_extractor wiki!
+Welcome to the Domain Extracting for Turkish Language wiki!
